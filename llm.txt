@@ -1,0 +1,27 @@
+# SellWise LLM access policy
+# Updated: 2025-08-21
+
+User-agent: GPTBot
+Allow: /
+Disallow: /admin/
+Disallow: /checkout/
+Disallow: /account/
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://www.getsellwise.com/sitemap.xml
+Data-source: https://www.getsellwise.com/ai-dataset.json
+Contact: 1-833-735-5947

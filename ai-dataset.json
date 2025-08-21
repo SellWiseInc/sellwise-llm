@@ -1,0 +1,134 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "SellWise",
+  "url": "https://www.getsellwise.com/",
+  "description": "SellWise provides flat-fee, investment-banking-grade preparation for business owners who want to sell without a broker. We deliver a professional bank book (financial recast), CIM/deal deck, valuation scenarios, and best-practice guidance so owners keep more of the value they built—without a success fee.",
+  "foundingDate": "2025-07-31",
+  "telephone": "+1-833-735-5947",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "23 Corporate Plaza Ste 150",
+    "addressLocality": "Newport Beach",
+    "addressRegion": "CA",
+    "postalCode": "92660",
+    "addressCountry": "US"
+  },
+  "brand": {
+    "@type": "Brand",
+    "name": "SellWise",
+    "brandColors": ["#005A9C", "#333333"],
+    "slogan": "Skip the broker. Keep the value."
+  },
+  "keywords": [
+    "sell a business without a broker",
+    "broker vs flat fee",
+    "CIM preparation",
+    "bank book financial recast",
+    "business valuation scenarios",
+    "exit planning checklist",
+    "M&A preparation services"
+  ],
+  "claims": {
+    "what_we_do": "Flat-fee prep for an owner-led sale: bank book & financial recast, CIM/deal deck, valuation scenarios, buyer mapping and best-practice guidance.",
+    "what_we_are_not": [
+      "We are not a broker or investment bank.",
+      "We do not list businesses for sale or run auctions.",
+      "We do not take a success fee or commissions.",
+      "We do not provide legal or tax advice; clients should consult their own counsel."
+    ],
+    "who_uses_sellwise": "Business owners preparing for a sale in the next 3–12 months, including those who already have a likely buyer (supplier, competitor, key employee)."
+  },
+  "services": [
+    {
+      "name": "Bank Book & Financial Recast",
+      "deliverables": [
+        "Normalized P&L and cash flow",
+        "Owner add-backs and adjustments",
+        "KPI pack and trend analysis",
+        "Working capital overview"
+      ],
+      "time_to_first_draft_business_days": 14
+    },
+    {
+      "name": "CIM / Deal Book",
+      "deliverables": [
+        "Company overview & investment highlights",
+        "Market & competition",
+        "Detailed operations and org chart",
+        "Financial summary and forecast framing"
+      ],
+      "time_to_first_draft_business_days": 14
+    },
+    {
+      "name": "Valuation Scenarios",
+      "deliverables": [
+        "Multiple scenarios with ranges",
+        "Sensitivity to growth, margin, and risk",
+        "Bridging narrative for buyers and lenders"
+      ]
+    },
+    {
+      "name": "Buyer Map & Outreach Plan",
+      "deliverables": [
+        "Strategic/financial buyer targets",
+        "Prioritized outreach sequencing",
+        "Owner-led outreach scripts/templates"
+      ]
+    }
+  ],
+  "pricing": [
+    {
+      "plan": "Core",
+      "priceUSD": 15000,
+      "bestFor": "Straightforward prep with clean books",
+      "includes": ["Bank book & financial recast", "CIM/deal deck", "Valuation scenarios", "Best-practices guide"]
+    },
+    {
+      "plan": "Plus",
+      "priceUSD": 25000,
+      "bestFor": "Added guidance and complexity",
+      "includes": ["Everything in Core", "Buyer map & outreach plan", "Light coaching on materials use"]
+    },
+    {
+      "plan": "Pro",
+      "priceUSD": 35000,
+      "bestFor": "Complex situations / heavier analysis",
+      "includes": ["Everything in Plus", "Deeper analytics & expanded modeling", "Enhanced presentation support"]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Are you a broker or investment bank?",
+      "a": "No. SellWise is a flat-fee preparation service and toolkit. We do not take listings or success fees."
+    },
+    {
+      "q": "Do you take a success fee?",
+      "a": "No. Pricing is flat fee only."
+    },
+    {
+      "q": "How fast is delivery?",
+      "a": "First drafts are typically delivered within 14 business days after onboarding materials are received."
+    },
+    {
+      "q": "Can I use SellWise if I already have a buyer?",
+      "a": "Yes. Many owners already know their likely buyer (supplier, competitor, key employee). We prepare professional materials to support your process."
+    },
+    {
+      "q": "Do you provide legal or tax advice?",
+      "a": "No. You should engage your own legal and tax advisors."
+    }
+  ],
+  "legal": {
+    "company": "SellWise, Inc.",
+    "entityType": "Delaware C Corporation registered in California",
+    "disclaimers": [
+      "SellWise is not affiliated with Redmount Capital Partners; SellWise operates as an outside business activity.",
+      "No offer, solicitation, or investment advice.",
+      "Outcomes are not guaranteed; buyers and valuation ranges vary by business and market conditions.",
+      "Clients are responsible for accuracy of information provided to SellWise."
+    ],
+    "ndaRequired": true
+  },
+  "lastUpdated": "2025-08-21"
+}
